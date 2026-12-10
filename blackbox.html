@@ -99,7 +99,6 @@
 <h3>Reasoning</h3>
 <p>this is reasoning</p>
 <img src="media/IMG_0210.JPG" alt="Julia with box on her head" width="350"><img src="media/IMG_0211.JPG" alt="Julia with box on her head" width="350"><img src="media/IMG_0129.JPG" alt="Julia with box on her head" width="350">
-
 <style>
 Table, th, td {
   Border:1px solid black;
@@ -181,13 +180,22 @@ Table, th, td {
 <table style="width:100%"></table>
 <h3>Bloopers😭😭</h3>
 <img src="media/IMG_0125.JPG" alt="Julia with a box on her head" width="350"><img src="media/IMG_1605.JPG" alt="Julia stamping her box" width="350">
+
+<!-- Loads the 3D viewer from the web -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+
+<!-- Your scene: drag to spin, scroll to zoom -->
+<model-viewer id="scene" src="media/model.glb"
+    alt="My 3D scene of the black box"
+    camera-controls autoplay shadow-intensity="0.6">
+</model-viewer>
+
 <h2>Maya Scene Video</h2>
 
 <video controls autoplay muted loop playsinline>
     <source src="media/animation.mp4" type="video/mp4">
     Your browser does not support the video tag.
 </video>
-<img src="media/IMG_0167.JPG" alt="QR code" width="350">
 
 </body>
 </html>
